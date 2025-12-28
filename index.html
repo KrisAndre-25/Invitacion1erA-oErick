@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erick Andre Cumple 1 Año 🎉 - Invitación Oficial</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Quicksand:wght@300;400;500;600;700&family=Bubblegum+Sans&family=Comic+Neue:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👑</text></svg>">
+</head>
+<body>
+
+    <!-- ========================================
+         SECCIÓN 1: PORTADA PRINCIPAL
+    ======================================== -->
+    <section id="portada" class="portada-section">
+        <!-- Formas de Mickey Mouse en el fondo -->
+        <div class="mickey-shapes">
+            <div class="mickey-head mickey-1"></div>
+            <div class="mickey-head mickey-2"></div>
+            <div class="mickey-head mickey-3"></div>
+            <div class="mickey-head mickey-4"></div>
+            <div class="mickey-head mickey-5"></div>
+            <div class="mickey-head mickey-6"></div>
+        </div>
+        
+        <!-- Partículas decorativas de fondo -->
+        <div class="particulas-fondo">
+            <div class="particula particula-1">🎈</div>
+            <div class="particula particula-2">🎁</div>
+            <div class="particula particula-3">🎊</div>
+            <div class="particula particula-4">⭐</div>
+            <div class="particula particula-5">🎉</div>
+            <div class="particula particula-6">🎂</div>
+            <div class="particula particula-7">🎈</div>
+            <div class="particula particula-8">✨</div>
+        </div>
+        
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-md-10">
+                    <div class="portada-card">
+                        
+                        <!-- CARRUSEL DE FOTOS HORIZONTAL -->
+                        <div class="carrusel-fotos-container">
+                            <div class="carrusel-fotos">
+                                <!-- FOTO 1 - La que ya tienes -->
+                                <div class="foto-item active">
+                                    <img src="assets/imagen1.jpeg" alt="Erick Andre - Foto 1">
+                                    <div class="corona-foto">👑</div>
+                                </div>
+                                
+                                <!-- FOTO 2 - AGREGA AQUÍ TU SEGUNDA FOTO -->
+                                <!-- Reemplaza "imagen2.jpeg" con el nombre de tu archivo -->
+                                <div class="foto-item">
+                                    <img src="assets/imagen2.jpeg" alt="Erick Andre - Foto 2">
+                                    <div class="corona-foto">👑</div>
+                                </div>
+                                
+                                <!-- FOTO 3 - AGREGA AQUÍ TU TERCERA FOTO -->
+                                <!-- Reemplaza "imagen3.jpeg" con el nombre de tu archivo -->
+                                <div class="foto-item">
+                                    <img src="assets/imagen3.jpeg" alt="Erick Andre - Foto 3">
+                                    <div class="corona-foto">👑</div>
+                                </div>
+                            </div>
+                            
+                            <!-- Indicadores del carrusel -->
+                            <div class="carrusel-indicadores">
+                                <span class="indicador active" data-slide="0"></span>
+                                <span class="indicador" data-slide="1"></span>
+                                <span class="indicador" data-slide="2"></span>
+                            </div>
+                            
+                            <!-- Botones de navegación -->
+                            <button class="carrusel-btn prev" onclick="cambiarFoto(-1)">
+                                <i class="bi bi-chevron-left"></i>
+                            </button>
+                            <button class="carrusel-btn next" onclick="cambiarFoto(1)">
+                                <i class="bi bi-chevron-right"></i>
+                            </button>
+                        </div>
+                        
+                        <!-- Título principal -->
+                        <h1 class="titulo-principal">
+                            Erick Andre
+                        </h1>
+                        
+                        <!-- Apellidos -->
+                        <h2 class="apellidos">
+                            Astudillo Navarro
+                        </h2>
+                        
+                        <!-- Separador decorativo -->
+                        <div class="separador-decorativo">
+                            <span class="linea"></span>
+                            <span class="estrella">⭐</span>
+                            <span class="linea"></span>
+                        </div>
+                        
+                        <!-- Número 1 grande -->
+                        <div class="numero-cumpleanos">
+                            <div class="numero-wrapper">
+                                <span class="numero">1</span>
+                                <span class="texto-año">añito</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Texto invitación portada -->
+                        <p class="texto-invitacion-portada">
+                            ¡Celebra conmigo mi primer cumpleaños!
+                        </p>
+                        
+                        <!-- Fecha destacada -->
+                        <div class="fecha-destacada-portada">
+                            <i class="bi bi-calendar-heart"></i>
+                            <span>14 de Febrero 2026</span>
+                        </div>
+                        
+                        <!-- Botón abrir invitación -->
+                        <button class="btn-abrir-invitacion" onclick="abrirInvitacion()">
+                            <i class="bi bi-envelope-heart-fill"></i>
+                            <span>Abrir Invitación</span>
+                        </button>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN 2: CONTENIDO COMPLETO
+    ======================================== -->
+    <section id="contenido" class="contenido-section d-none">
+        <!-- Formas de Mickey en contenido también -->
+        <div class="mickey-shapes">
+            <div class="mickey-head mickey-7"></div>
+            <div class="mickey-head mickey-8"></div>
+            <div class="mickey-head mickey-9"></div>
+        </div>
+        
+        <!-- ICONOS FLOTANTES INTERACTIVOS -->
+        <div class="iconos-flotantes">
+            <!-- Iconos de Mickey Mouse y Coronas alternados -->
+            <div class="icono-flotante">🐭</div>
+            <div class="icono-flotante">👑</div>
+            <div class="icono-flotante">🐭</div>
+            <div class="icono-flotante">👑</div>
+            <div class="icono-flotante">🐭</div>
+            <div class="icono-flotante">👑</div>
+            <div class="icono-flotante">🐭</div>
+            <div class="icono-flotante">👑</div>
+            <div class="icono-flotante">🐭</div>
+            <div class="icono-flotante">👑</div>
+            <div class="icono-flotante">🐭</div>
+            <div class="icono-flotante">👑</div>
+            <div class="icono-flotante">🐭</div>
+            <div class="icono-flotante">👑</div>
+            <div class="icono-flotante">🐭</div>
+        </div>
+        
+        <div class="container py-5">
+            
+            <!-- ========================================
+                 ENCABEZADO DE BIENVENIDA CON CARRUSEL
+            ======================================== -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-10">
+                    <div class="bienvenida-header text-center">
+                        <!-- Carrusel en bienvenida también -->
+                        <div class="carrusel-bienvenida">
+                            <div class="foto-bienvenida-item active">
+                                <img src="assets/imagen1.jpeg" alt="Erick Andre">
+                            </div>
+                            <div class="foto-bienvenida-item">
+                                <img src="assets/imagen2.jpeg" alt="Erick Andre">
+                            </div>
+                            <div class="foto-bienvenida-item">
+                                <img src="assets/imagen3.jpeg" alt="Erick Andre">
+                            </div>
+                            <div class="corona-bienvenida">👑</div>
+                        </div>
+                        
+                        <div class="icono-bienvenida">🎂</div>
+                        <h2 class="titulo-bienvenida">¡Estás Invitado!</h2>
+                        <p class="subtitulo-bienvenida">
+                            Celebremos juntos el primer cumpleaños de nuestro pequeño príncipe
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================
+                 MENSAJE DE INVITACIÓN
+            ======================================== -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-10">
+                    <div class="card tarjeta-personalizada tarjeta-mensaje">
+                        <div class="card-body p-4 p-md-5">
+                            <div class="icono-tarjeta text-center mb-4">
+                                <i class="bi bi-heart-fill"></i>
+                            </div>
+                            <div class="mensaje-principal">
+                                <p class="texto-mensaje">
+                                    Con muchísima alegría y emoción, queremos invitarte a celebrar 
+                                    el <strong>primer año de vida</strong> de nuestro hijo 
+                                    <strong class="nombre-destacado">Erick Andre</strong>.
+                                </p>
+                                <p class="texto-mensaje">
+                                    Ha sido un año lleno de amor, risas, primeros pasos y momentos 
+                                    inolvidables. Ahora queremos compartir este día especial contigo, 
+                                    rodeados de familia, amigos y mucha diversión.
+                                </p>
+                                <p class="texto-mensaje mb-0">
+                                    ¡Será una fiesta increíble que no te puedes perder! 🎉
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================
+                 DETALLES DEL EVENTO
+            ======================================== -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-10">
+                    <div class="card tarjeta-personalizada tarjeta-detalles">
+                        <div class="card-header tarjeta-header">
+                            <h3 class="titulo-card mb-0">
+                                <i class="bi bi-info-circle-fill me-2"></i>
+                                Detalles del Evento
+                            </h3>
+                        </div>
+                        <div class="card-body p-4">
+                            
+                            <!-- Fecha -->
+                            <div class="detalle-item">
+                                <div class="detalle-icono">
+                                    <i class="bi bi-calendar2-event-fill"></i>
+                                </div>
+                                <div class="detalle-contenido">
+                                    <h4 class="detalle-titulo">Fecha</h4>
+                                    <p class="detalle-texto mb-0">
+                                        Sábado, 14 de Febrero de 2026
+                                    </p>
+                                    <small class="detalle-extra">
+                                        ¡Día del amor y la amistad! ❤️
+                                    </small>
+                                </div>
+                            </div>
+
+                            <!-- Hora -->
+                            <div class="detalle-item">
+                                <div class="detalle-icono">
+                                    <i class="bi bi-clock-fill"></i>
+                                </div>
+                                <div class="detalle-contenido">
+                                    <h4 class="detalle-titulo">Hora</h4>
+                                    <p class="detalle-texto mb-0">
+                                        15:00 horas (3:00 PM)
+                                    </p>
+                                    <small class="detalle-extra">
+                                        ¡Te esperamos puntual! ⏰
+                                    </small>
+                                </div>
+                            </div>
+
+                            <!-- Lugar -->
+                            <div class="detalle-item">
+                                <div class="detalle-icono">
+                                    <i class="bi bi-geo-alt-fill"></i>
+                                </div>
+                                <div class="detalle-contenido">
+                                    <h4 class="detalle-titulo">Lugar</h4>
+                                    <p class="detalle-texto mb-1">
+                                        <strong>Se confirmará por WhatsApp</strong>
+                                    </p>
+                                    <small class="detalle-extra">
+                                        Te enviaremos la dirección exacta días antes del evento 📍
+                                    </small>
+                                </div>
+                            </div>
+
+                            <!-- Vestimenta -->
+                            <div class="detalle-item mb-0">
+                                <div class="detalle-icono">
+                                    <i class="bi bi-emoji-smile-fill"></i>
+                                </div>
+                                <div class="detalle-contenido">
+                                    <h4 class="detalle-titulo">Vestimenta</h4>
+                                    <p class="detalle-texto mb-1">
+                                        <strong>¡Ven como quieras!</strong>
+                                    </p>
+                                    <small class="detalle-extra">
+                                        Lo importante es que te sientas cómodo y listo para divertirte 💕✨
+                                    </small>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================
+                 CONTADOR REGRESIVO
+            ======================================== -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-10">
+                    <div class="card tarjeta-personalizada tarjeta-contador">
+                        <div class="card-header tarjeta-header-contador">
+                            <h3 class="titulo-card text-white mb-0">
+                                <i class="bi bi-hourglass-split me-2"></i>
+                                Cuenta Regresiva para la Fiesta
+                            </h3>
+                        </div>
+                        <div class="card-body p-4 p-md-5">
+                            <div class="contador-wrapper">
+                                <div class="row g-3">
+                                    
+                                    <!-- Días -->
+                                    <div class="col-6 col-md-3">
+                                        <div class="contador-box">
+                                            <div class="contador-numero" id="dias">00</div>
+                                            <div class="contador-label">Días</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Horas -->
+                                    <div class="col-6 col-md-3">
+                                        <div class="contador-box">
+                                            <div class="contador-numero" id="horas">00</div>
+                                            <div class="contador-label">Horas</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Minutos -->
+                                    <div class="col-6 col-md-3">
+                                        <div class="contador-box">
+                                            <div class="contador-numero" id="minutos">00</div>
+                                            <div class="contador-label">Minutos</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Segundos -->
+                                    <div class="col-6 col-md-3">
+                                        <div class="contador-box">
+                                            <div class="contador-numero" id="segundos">00</div>
+                                            <div class="contador-label">Segundos</div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                            
+                            <div class="text-center mt-4">
+                                <p class="texto-contador-info">
+                                    <i class="bi bi-info-circle-fill me-2"></i>
+                                    Tiempo restante hasta el gran día
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================
+                 CONFIRMACIÓN DE ASISTENCIA
+            ======================================== -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-10">
+                    <div class="card tarjeta-personalizada tarjeta-confirmacion">
+                        <div class="card-header tarjeta-header">
+                            <h3 class="titulo-card mb-0">
+                                <i class="bi bi-check2-circle me-2"></i>
+                                Confirma tu Asistencia
+                            </h3>
+                        </div>
+                        <div class="card-body p-4 p-md-5 text-center">
+                            
+                            <div class="confirmacion-intro mb-4">
+                                <p class="texto-confirmacion">
+                                    ¿Podrás acompañarnos en este día tan especial?
+                                </p>
+                                <p class="texto-confirmacion-subtitulo">
+                                    Tu respuesta nos ayuda a preparar todo para que disfrutes al máximo
+                                </p>
+                            </div>
+
+                            <!-- Botones de confirmación -->
+                            <div class="row g-3 justify-content-center mb-4">
+                                <div class="col-md-6 col-lg-5">
+                                    <button class="btn btn-confirmar btn-confirmar-si w-100" onclick="confirmarAsistencia('si')">
+                                        <i class="bi bi-emoji-laughing-fill me-2"></i>
+                                        <span>¡Claro que sí!</span>
+                                    </button>
+                                </div>
+                                <div class="col-md-6 col-lg-5">
+                                    <button class="btn btn-confirmar btn-confirmar-no w-100" onclick="confirmarAsistencia('no')">
+                                        <i class="bi bi-emoji-frown-fill me-2"></i>
+                                        <span>No podré asistir</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Mensaje de respuesta -->
+                            <div id="mensajeConfirmacion" class="mensaje-confirmacion-respuesta"></div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================
+                 INFORMACIÓN DE CONTACTO
+            ======================================== -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-10">
+                    <div class="card tarjeta-personalizada tarjeta-contacto">
+                        <div class="card-header tarjeta-header">
+                            <h3 class="titulo-card mb-0">
+                                <i class="bi bi-chat-heart-fill me-2"></i>
+                                Contáctanos
+                            </h3>
+                        </div>
+                        <div class="card-body p-4 p-md-5">
+                            
+                            <div class="contacto-intro text-center mb-4">
+                                <p class="texto-contacto">
+                                    Para cualquier consulta o confirmación, puedes contactarnos por WhatsApp
+                                </p>
+                            </div>
+
+                            <div class="row g-4">
+                                
+                                <!-- Mamá -->
+                                <div class="col-md-6">
+                                    <div class="contacto-card">
+                                        <div class="contacto-emoji">👩‍👦</div>
+                                        <h4 class="contacto-rol">Mamá</h4>
+                                        <p class="contacto-nombre">Natalia Navarro</p>
+                                        <a href="https://wa.me/56920714213" target="_blank" class="btn btn-whatsapp">
+                                            <i class="bi bi-whatsapp me-2"></i>
+                                            +569 2071 4213
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <!-- Papá -->
+                                <div class="col-md-6">
+                                    <div class="contacto-card">
+                                        <div class="contacto-emoji">👨‍👦</div>
+                                        <h4 class="contacto-rol">Papá</h4>
+                                        <p class="contacto-nombre">Kristopher Astudillo</p>
+                                        <a href="https://wa.me/56932047833" target="_blank" class="btn btn-whatsapp">
+                                            <i class="bi bi-whatsapp me-2"></i>
+                                            +569 3204 7833
+                                        </a>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <!-- Nota adicional -->
+                            <div class="contacto-nota mt-4 text-center">
+                                <p class="mb-0">
+                                    <i class="bi bi-info-circle-fill me-2"></i>
+                                    También puedes contactarnos para cualquier pregunta sobre regalos, alergias alimentarias o necesidades especiales
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================
+                 COMPARTIR INVITACIÓN
+            ======================================== -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-10">
+                    <div class="card tarjeta-personalizada tarjeta-compartir">
+                        <div class="card-body p-4 text-center">
+                            
+                            <div class="compartir-header mb-4">
+                                <div class="icono-compartir">
+                                    <i class="bi bi-share-fill"></i>
+                                </div>
+                                <h3 class="titulo-compartir">Comparte la Invitación</h3>
+                                <p class="texto-compartir">
+                                    Ayúdanos a invitar a más amigos y familiares
+                                </p>
+                            </div>
+
+                            <!-- Botones de compartir -->
+                            <div class="botones-redes-sociales">
+                                <button class="btn-red-social btn-whatsapp-social" onclick="compartirWhatsApp()" title="Compartir por WhatsApp">
+                                    <i class="bi bi-whatsapp"></i>
+                                </button>
+                                <button class="btn-red-social btn-link-social" onclick="copiarEnlace()" title="Copiar enlace">
+                                    <i class="bi bi-link-45deg"></i>
+                                </button>
+                            </div>
+
+                            <!-- Mensaje de enlace copiado -->
+                            <div id="mensajeCopiado" class="mensaje-copiado mt-3">
+                                <i class="bi bi-check-circle-fill me-2"></i>
+                                ¡Enlace copiado al portapapeles!
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================
+                 MENSAJE DE DESPEDIDA
+            ======================================== -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-10">
+                    <div class="card tarjeta-personalizada tarjeta-despedida">
+                        <div class="card-body p-4 p-md-5 text-center">
+                            
+                            <div class="despedida-emoji mb-4">🎈🎉🎂</div>
+                            
+                            <h3 class="despedida-titulo">¡Te Esperamos!</h3>
+                            
+                            <p class="despedida-texto">
+                                Será un día lleno de alegría, risas, juegos y mucha diversión. 
+                                No faltes a esta celebración tan especial para nosotros.
+                            </p>
+
+                            <p class="despedida-texto mb-4">
+                                Tu presencia es el mejor regalo que podemos recibir. 
+                                ¡Nos vemos pronto!
+                            </p>
+
+                            <div class="firma-familia">
+                                <p class="firma-texto">Con mucho cariño,</p>
+                                <h4 class="firma-nombre">Familia Astudillo Navarro</h4>
+                                <div class="firma-corazones">💙💛💙</div>
+                            </div>
+
+                            <!-- Botón volver -->
+                            <button class="btn btn-volver-portada mt-4" onclick="volverPortada()">
+                                <i class="bi bi-arrow-left-circle-fill me-2"></i>
+                                Volver al Inicio
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========================================
+         CONTENEDOR DE CONFETTI
+    ======================================== -->
+    <div id="confettiContainer"></div>
+
+    <!-- ========================================
+         SCRIPTS
+    ======================================== -->
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Script Personalizado -->
+    <script src="script.js"></script>
+
+</body>
+</html>
